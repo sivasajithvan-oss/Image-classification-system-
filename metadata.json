@@ -1,0 +1,6 @@
+{
+  "name": "CrimsonLab — Image ML for Kids",
+  "description": "Train, test, and build with your own image recognition AI models in a black-and-red interactive machine learning studio for kids.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
